@@ -46,6 +46,8 @@ body{
     justify-content: space-between;
     color: white;
     font-size: 30px;
+    display: flex;
+    justify-content: space-between;
 }
 .hamburg img{
     gap: 50px; 
@@ -54,6 +56,4 @@ body{
     border-radius: 20px;
     height: 300px;
     width: 400px;
-    display: flex;
-    justify-content: space-between;
 }
